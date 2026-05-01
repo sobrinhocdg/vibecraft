@@ -1,0 +1,16 @@
+[
+{
+  "modid": "dungeoninfinita",
+  "name": "Dungeon Infinita",
+  "description": "Adiciona uma dimensão infinita de labirintos gerados proceduralmente, com salas de tesouro, armadilhas mortais, spawners e um Boss desafiador. Sobreviva se puder!",
+  "version": "1.0.0",
+  "mcversion": "1.5.2",
+  "url": "https://github.com/seu-usuario/dungeon-infinita-1.5.2",
+  "updateUrl": "",
+  "authorList": ["SeuNome"],
+  "credits": "Desenvolvido com Minecraft Forge 1.5.2 e MCP. Algoritmo de Random Walk customizado.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": ["Forge@7.8.1.738"]
+}
+]
